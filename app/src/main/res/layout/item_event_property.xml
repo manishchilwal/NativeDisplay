@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One "property name -> property value" row, inflated by MainActivity. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@color/demo_background"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/property_name"
+        android:textColor="@color/demo_text_secondary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/property_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/property_name"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:textColor="@color/demo_text_primary"
+        tools:ignore="TextFields" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/property_value"
+        android:textColor="@color/demo_text_secondary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/property_value_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/property_value"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:textColor="@color/demo_text_primary"
+        tools:ignore="TextFields" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/remove_property_button"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:text="@string/remove" />
+</LinearLayout>
